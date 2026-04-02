@@ -112,6 +112,10 @@ export default function App() {
     else document.documentElement.classList.remove('dark');
   }, [theme]);
 
+  useEffect(() => {
+  document.title = "arcFocus";
+}, []);
+
   // Fetch tasks from Supabase
   useEffect(() => {
     if (session) {
